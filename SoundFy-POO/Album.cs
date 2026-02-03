@@ -3,8 +3,13 @@ namespace SoundFy_POO;
 public class Album
 {
     private List<Musica> MusicasSalvas = new List<Musica>();
+
+    public Album(string nomeAlbum)
+    {
+        NomeAlbum = nomeAlbum;
+    }
     
-    public string NomeAlbum { get; set; }
+    public string NomeAlbum { get; }
     
     //Arrow Function que soma a duração de todas as músicas que estão na lista
     public int DuracaoTotal => MusicasSalvas.Sum(m => m.Duracao);

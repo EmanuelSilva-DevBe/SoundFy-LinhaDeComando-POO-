@@ -3,8 +3,13 @@ namespace SoundFy_POO;
 public class Banda
 {
     private List<Album> albums = new List<Album>();
+
+    public Banda(string nome)
+    {
+        Nome = nome;
+    }
     
-    public string Nome { get; set; }
+    public string Nome { get; }
 
 
     public void AdicionarAlbum(Album album)

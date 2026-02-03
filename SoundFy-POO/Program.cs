@@ -1,19 +1,12 @@
 ﻿using SoundFy_POO;
 
-Album album1 = new Album();
-Banda banda1 = new Banda();
+Album album1 = new Album("Homem litúrgico");
+Banda banda1 = new Banda("Projeto Sola");
 
-banda1.Nome = "Projeto sola";
 
-album1.NomeAlbum = "Homem litúrgico";
 
-Musica musica1 = new Musica(banda1);
-musica1.Nome = "Até outra vez";
-musica1.Duracao = 232;
-
-Musica musica2 = new Musica(banda1);
-musica2.Nome = "Confissões";
-musica2.Duracao = 192;
+Musica musica1 = new Musica(banda1, "Até outra vez", 232);
+Musica musica2 = new Musica(banda1, "Confissões", 192);
 
 album1.AdicionarMusica(musica1);
 album1.AdicionarMusica(musica2);

@@ -2,15 +2,17 @@ using SoundFy_POO;
 
 public class Musica
 {
-    public Musica(Banda artista)
+    public Musica(Banda artista, string nomeMusica, int duracao)
     {
         Artista = artista;
+        Nome = nomeMusica;
+        Duracao = duracao;
     }
     
-    public string Nome { get; set; }
+    public string Nome { get; }
     public Banda Artista { get;  }
-    public int Duracao { get; set; }
-    public bool Disponivel { get; set; }
+    public int Duracao { get; }
+    public bool Disponivel { get; }
     
     //se trata de uma propriedade que só é possível fazer a leitura - Equivalente a propriedade só ter o GET
     public string Descricao =>
