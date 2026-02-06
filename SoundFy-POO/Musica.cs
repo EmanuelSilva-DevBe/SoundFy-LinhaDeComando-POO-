@@ -12,7 +12,7 @@ public class Musica
     public string Nome { get; }
     public Banda Artista { get;  }
     public int Duracao { get; }
-    public bool Disponivel { get; }
+    public bool Disponivel { get; set; }
     
     //se trata de uma propriedade que só é possível fazer a leitura - Equivalente a propriedade só ter o GET
     public string Descricao =>
@@ -21,7 +21,7 @@ public class Musica
     public void exibirDados()
     {
         Console.WriteLine($"Nome do música: {Nome}");
-        Console.WriteLine($"Artista: {Artista}");
+        Console.WriteLine($"Artista: {Artista.Nome}");
         Console.WriteLine($"Duração: {Duracao} Segundos");
         if (Disponivel)
         {

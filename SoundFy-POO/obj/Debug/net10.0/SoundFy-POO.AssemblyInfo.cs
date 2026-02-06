@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SoundFy-POO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+219275198f91349dc2f6f0e431bd04a4fb32a6b7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+99d99f4d2d6b1f835bd5929bb80f2d9a7d419efc")]
 [assembly: System.Reflection.AssemblyProductAttribute("SoundFy-POO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SoundFy-POO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
